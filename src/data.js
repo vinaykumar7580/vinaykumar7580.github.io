@@ -64,9 +64,14 @@ export const projects = [
     subtitle: "Smart Crop Intelligence Platform",
     featured: true,
     description:
-      "Diagnoses crop diseases and analyses soil (NPK, pH) from uploaded photos through a three-step pipeline: vision-model analysis, RAG retrieval and structured LLM synthesis. Includes a context-aware RAG chat assistant over a custom agricultural knowledge base, weather advisory, mandi price forecasts and a farmer community feed.",
-    highlights: ["Vision → RAG → LLM pipeline", "FAISS vector search", "Multi-LLM provider support", "JWT-secured FastAPI"],
-    stack: ["Python", "FastAPI", "Next.js", "LangChain", "RAG", "FAISS"],
+      "Diagnoses crop diseases and analyses soil (NPK, pH) from photos using a LangGraph pipeline: Gemini vision analysis, crop-aware RAG retrieval, JSON diagnosis and schema validation with retry. A LangGraph farm agent uses tools for knowledge search, live weather and mandi prices, with a grounding check that rejects doses or prices not found in tool data. Also includes a farmer community feed.",
+    highlights: [
+      "Retrieval hit@3: 88% → 98%",
+      "Wrong-crop results: 25% → 0%",
+      "FAISS KB with Hinglish query expansion",
+      "47 pytest tests + GitHub Actions CI",
+    ],
+    stack: ["Python", "FastAPI", "Next.js", "LangGraph", "LangChain", "RAG", "FAISS"],
     live: "https://agrimind-ai-frontend.vercel.app",
     code: "https://github.com/vinaykumar7580/agrimind-ai-frontend",
     codeBackend: "https://github.com/vinaykumar7580/agrimind-ai-backend",
