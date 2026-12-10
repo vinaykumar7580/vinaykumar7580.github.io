@@ -33,9 +33,8 @@ export const experience = [
   {
     company: "One Health Assist",
     role: "Full Stack Web Developer",
-    period: "Jul 2024 — Present",
+    period: "Jul 2024 — Dec 2026",
     location: "Mumbai, Maharashtra",
-    current: true,
     stack: ["Next.js", "Redux", "Node.js", "Express", "MySQL", "Firebase", "Zoho Books"],
     points: [
       "Integrated Zoho Books with Node.js, Express.js and MySQL to sync invoices, purchase orders, journal entries, inventory and expenses — and automated bank transaction settlement with cron jobs.",
