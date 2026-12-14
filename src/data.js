@@ -3,9 +3,9 @@
 export const profile = {
   name: "Vinaykumar Hatwar",
   firstName: "Vinaykumar",
-  role: "Full Stack Web Developer",
+  role: "Full Stack Developer",
   roles: [
-    "Full Stack Web Developer",
+    "Full Stack Developer",
     "Next.js & Node.js Engineer",
     "AI / RAG Builder",
     "REST API Architect",
@@ -19,40 +19,40 @@ export const profile = {
   githubUser: "vinaykumar7580",
   linkedin: "https://www.linkedin.com/in/vinaykumar-hatwar-a508831a1/",
   summary:
-    "Full Stack Web Developer with nearly 3 years of experience building healthcare and enterprise web applications using React.js, Next.js, Node.js, Express.js and MySQL. I design REST APIs, integrate third-party services like Zoho Books and Firebase, automate backend workflows, and build AI-powered features with Python, LangChain and RAG.",
+    "Full Stack Developer with nearly 3 years of experience shipping healthcare and enterprise web apps with React.js, Next.js, Redux, Node.js, Express.js and MySQL — from database schema and REST APIs to dashboards, third-party integrations (Zoho Books, Firebase) and cron automation. I also build AI features with FastAPI, LangGraph and RAG.",
 };
 
 export const stats = [
   { value: 3, suffix: "", label: "Years building for the web", prefix: "~" },
   { value: 5, suffix: "+", label: "Healthcare modules shipped" },
   { value: 25, suffix: "+", label: "Public repositories" },
-  { value: 1, suffix: "", label: "Full-stack AI platform" },
+  { value: 20, suffix: "K+", label: "Users on dashboards I built" },
 ];
 
 export const experience = [
   {
     company: "One Health Assist",
-    role: "Full Stack Web Developer",
+    role: "Full Stack Developer",
     period: "Jul 2024 — Dec 2026",
     location: "Mumbai, Maharashtra",
-    stack: ["Next.js", "Redux", "Node.js", "Express", "MySQL", "Firebase", "Zoho Books"],
+    stack: ["Next.js", "TypeScript", "Redux", "Tailwind CSS", "Node.js", "Express", "MySQL", "Redis", "Firebase", "Zoho Books", "Docker", "AWS"],
     points: [
-      "Integrated Zoho Books with Node.js, Express.js and MySQL to sync invoices, purchase orders, journal entries, inventory and expenses — and automated bank transaction settlement with cron jobs.",
-      "Designed and built a Pill Reminder service with medication scheduling, grouped medications and Firebase push notifications, including the database schema and REST APIs.",
-      "Implemented the Corporate GPC module for wellness packages (sessions, lab tests, doctor consultations) with bulk employee onboarding via Excel, wellness challenges and an organisation Happiness Index.",
-      "Developed the User Dashboard in Next.js + Redux: health score, Healthlocker (vitals, diagnostics, lifestyle, nutrition), calorie & step trackers, appointment booking and expert Q&A.",
-      "Built the Wellness Expert Admin portal to create one-on-one and classroom sessions, manage calendar slots, Health Circles and diet plans, and track expert earnings.",
+      "Owned the Zoho Books integration with Node.js, Express.js and MySQL to sync invoices, purchase orders, journal entries, inventory and expenses for 500+ orders a month; automated bank-transaction settlement with cron jobs.",
+      "Owned the Pill Reminder service end to end: database schema, REST APIs, medication scheduling with grouped medications, and Firebase push notifications for 5,000+ users.",
+      "Owned the Corporate GPC module for wellness packages (sessions, lab tests, doctor consultations), with bulk employee onboarding via Excel upload, wellness challenges and an organisation Happiness Index.",
+      "Developed the User Dashboard in Next.js, TypeScript, Redux and Tailwind CSS for 20,000+ users, covering health score, Healthlocker (vitals, diagnostics, lifestyle, nutrition), calorie and step trackers, appointment booking and expert Q&A.",
+      "Owned and built the Wellness Expert Admin portal in Next.js for one-on-one and classroom sessions, calendar slot management, Health Circles, diet plans and expert earnings tracking.",
+      "Reduced cached API and page response times from 3–5 s to 5–8 ms using MySQL indexes, pagination and Redis caching; reviewed teammates’ pull requests and fixed production bugs in Docker-deployed services on AWS.",
     ],
   },
   {
     company: "Dream Viewer Infotech",
-    role: "Full Stack Web Developer",
+    role: "Full Stack Developer",
     period: "Feb 2024 — Jun 2024",
     location: "Bounsi, Bihar",
     stack: ["React.js", "Redux", "REST APIs"],
     points: [
-      "Developed frontend features in React.js with Redux for a billing platform used by subscription-based businesses.",
-      "Integrated frontend screens with backend REST APIs and collaborated with the team to deliver features end to end.",
+      "Developed billing and subscription features in React.js and Redux for a subscription billing platform, integrating the screens with backend REST APIs.",
     ],
   },
 ];
@@ -63,7 +63,7 @@ export const projects = [
     subtitle: "Smart Crop Intelligence Platform",
     featured: true,
     description:
-      "Diagnoses crop diseases and analyses soil (NPK, pH) from photos using a LangGraph pipeline: Gemini vision analysis, crop-aware RAG retrieval, JSON diagnosis and schema validation with retry. A LangGraph farm agent uses tools for knowledge search, live weather and mandi prices, with a grounding check that rejects doses or prices not found in tool data. Also includes a farmer community feed.",
+      "Diagnoses crop diseases and analyses soil (NPK, pH) from photos using a LangGraph pipeline: Gemini vision analysis, crop-aware RAG retrieval, JSON diagnosis and schema validation with retry. A LangGraph farm agent uses LangChain tools for knowledge search, live weather (OpenWeatherMap) and mandi prices (Agmarknet), with a grounding check that rejects doses or prices not found in tool data. Ships JWT-authenticated FastAPI REST APIs and a farmer community feed in Next.js, deployed on Vercel, Render and TiDB Cloud.",
     highlights: [
       "Retrieval hit@3: 88% → 98%",
       "Wrong-crop results: 25% → 0%",
@@ -87,10 +87,13 @@ export const projects = [
 export const skillGroups = [
   { title: "Languages", items: ["JavaScript", "TypeScript", "Python", "SQL", "HTML5", "CSS3"] },
   { title: "Frontend", items: ["React.js", "Next.js", "Redux", "Tailwind CSS"] },
-  { title: "Backend", items: ["Node.js", "Express.js", "REST APIs", "FastAPI"] },
-  { title: "AI / LLM", items: ["LangChain", "LangGraph", "RAG", "FAISS"] },
-  { title: "Data", items: ["MySQL", "MongoDB", "Redis"] },
-  { title: "Tools", items: ["Git", "Docker", "Kafka", "Postman", "Jira", "Firebase", "Zoho Books API", "AWS"] },
+  { title: "Backend", items: ["Node.js", "Express.js", "REST APIs", "Cron Jobs", "FastAPI", "JWT Auth"] },
+  { title: "Data", items: ["MySQL", "MongoDB", "Redis", "TiDB", "FAISS"] },
+  { title: "AI / LLM", items: ["LangChain", "LangGraph", "RAG", "Gemini API"] },
+  {
+    title: "Tools",
+    items: ["Git", "GitHub Actions", "Pytest", "Postman", "Docker", "AWS", "Jira", "Firebase", "Zoho Books API", "Vercel", "Render"],
+  },
 ];
 
 export const certifications = [
@@ -98,11 +101,18 @@ export const certifications = [
   { title: "Prompt Engineering", issuer: "Masai School" },
 ];
 
-export const education = {
-  school: "S. N. Mor College, Tumsar",
-  degree: "Bachelor of Science (PCM)",
-  period: "2016 — 2019",
-};
+export const education = [
+  {
+    school: "Masai School",
+    degree: "Full Stack Web Development Program",
+    period: "Apr 2022 — Nov 2023",
+  },
+  {
+    school: "S. N. Mor College, Tumsar",
+    degree: "Bachelor of Science (PCM)",
+    period: "2016 — 2019",
+  },
+];
 
 // EmailJS keys are public by design (they only allow sending via your template).
 export const emailjs = {

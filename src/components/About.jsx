@@ -30,15 +30,17 @@ export default function About() {
           </Reveal>
 
           <Reveal delay={0.15} className="about-cards">
-            <div className="mini-card">
-              <FiBookOpen />
-              <div>
-                <strong>{education.degree}</strong>
-                <span>
-                  {education.school} · {education.period}
-                </span>
+            {education.map((e) => (
+              <div className="mini-card" key={e.school}>
+                <FiBookOpen />
+                <div>
+                  <strong>{e.degree}</strong>
+                  <span>
+                    {e.school} · {e.period}
+                  </span>
+                </div>
               </div>
-            </div>
+            ))}
             {certifications.map((c) => (
               <div className="mini-card" key={c.title}>
                 <FiAward />
