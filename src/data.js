@@ -26,7 +26,7 @@ export const stats = [
   { value: 3, suffix: "", label: "Years building for the web", prefix: "~" },
   { value: 5, suffix: "+", label: "Healthcare modules shipped" },
   { value: 25, suffix: "+", label: "Public repositories" },
-  { value: 20, suffix: "K+", label: "Users on dashboards I built" },
+  { value: 1, suffix: "", label: "Full-stack AI platform" },
 ];
 
 export const experience = [
