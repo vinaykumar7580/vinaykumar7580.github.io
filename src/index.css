@@ -1223,3 +1223,21 @@ p {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ============ Skills: technical / soft ============ */
+.skills-heading {
+  margin: 0 0 1.2rem;
+  font-size: 1.35rem;
+}
+.soft-skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.skills-grid + .skills-heading {
+  margin-top: 3rem;
+}
+.soft-skills p {
+  margin: 0;
+  font-size: 0.95rem;
+}

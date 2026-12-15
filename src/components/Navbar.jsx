@@ -1,20 +1,22 @@
 import { useEffect, useState } from "react";
 import { motion, useScroll, useSpring } from "framer-motion";
-import { FiDownload, FiMenu, FiX } from "react-icons/fi";
-import { profile } from "../data";
+import { FiMenu, FiX } from "react-icons/fi";
 import { useActiveSection } from "../hooks";
+import ResumeLink from "./ResumeLink";
 
 const links = [
+  { id: "home", label: "Home" },
   { id: "about", label: "About" },
-  { id: "experience", label: "Experience" },
-  { id: "projects", label: "Projects" },
   { id: "skills", label: "Skills" },
+  { id: "projects", label: "Projects" },
   { id: "contact", label: "Contact" },
 ];
-const ids = ["home", ...links.map((l) => l.id)];
+// Experience has no nav item of its own; it counts as part of About.
+const ids = [...links.map((l) => l.id), "experience"];
 
 export default function Navbar() {
-  const active = useActiveSection(ids);
+  const section = useActiveSection(ids);
+  const active = section === "experience" ? "about" : section;
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const { scrollYProgress } = useScroll();
@@ -59,15 +61,11 @@ export default function Navbar() {
             </li>
           ))}
           <li className="nav-resume-mobile">
-            <a href={profile.resume} target="_blank" rel="noreferrer" download className="btn btn-primary">
-              <FiDownload /> Resume
-            </a>
+            <ResumeLink className="btn btn-primary" onClick={() => setOpen(false)} />
           </li>
         </ul>
 
-        <a href={profile.resume} target="_blank" rel="noreferrer" download className="btn btn-small btn-outline nav-resume">
-          <FiDownload /> Resume
-        </a>
+        <ResumeLink className="btn btn-small btn-outline nav-resume" />
 
         <button
           className="nav-toggle"

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef } from "react";
 import { useReducedMotion } from "framer-motion";
 import GitHubCalendar from "react-github-calendar";
-import { profile, skillGroups } from "../data";
+import { profile, skillGroups, softSkills } from "../data";
 import { Reveal, SectionHeading } from "./ui";
 
 const accents = ["#7c5cff", "#22d3ee", "#f472b6", "#a3e635", "#fbbf24", "#60a5fa"];
@@ -110,10 +110,11 @@ export default function Skills() {
 
   return (
     <section id="skills" className="section container">
-      <SectionHeading eyebrow="04 — Skills" title="My toolkit">
+      <SectionHeading eyebrow="03 — Skills" title="My toolkit">
         Hover the sphere to spin it.
       </SectionHeading>
 
+      <h3 className="skills-heading">Technical skills</h3>
       <div className="skills-grid">
         <Reveal className="sphere-wrap">
           <SkillSphere tags={tags} />
@@ -133,6 +134,16 @@ export default function Skills() {
             </Reveal>
           ))}
         </div>
+      </div>
+
+      <h3 className="skills-heading">Soft skills</h3>
+      <div className="soft-skills">
+        {softSkills.map((s, i) => (
+          <Reveal key={s.title} delay={i * 0.06} className="card skill-group">
+            <h3 style={{ "--c": accents[i % accents.length] }}>{s.title}</h3>
+            <p className="muted">{s.text}</p>
+          </Reveal>
+        ))}
       </div>
 
       <Reveal className="card github-card">

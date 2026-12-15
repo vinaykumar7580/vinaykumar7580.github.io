@@ -4,12 +4,6 @@ export const profile = {
   name: "Vinaykumar Hatwar",
   firstName: "Vinaykumar",
   role: "Full Stack Developer",
-  roles: [
-    "Full Stack Developer",
-    "Next.js & Node.js Engineer",
-    "AI / RAG Builder",
-    "REST API Architect",
-  ],
   location: "Bhandara, Maharashtra",
   email: "vinayhatwar16@gmail.com",
   phone: "+91 9011752350",
@@ -77,11 +71,40 @@ export const projects = [
     gradient: ["#16a34a", "#22d3ee"],
     emoji: "🌾",
   },
-
-
-
-
-
+  {
+    title: "DocChat",
+    subtitle: "Chat with your PDFs",
+    description:
+      "Upload PDFs and ask questions in plain language. Every answer shows the exact quote and page it came from, and the server checks each quote against the PDF text first. If nothing can be verified, the app says so instead of guessing.",
+    stack: ["Next.js", "TypeScript", "Express.js", "TiDB Vector", "Gemini API", "Tailwind CSS"],
+    live: "https://docchat-web-p23o.onrender.com",
+    code: "https://github.com/vinaykumar7580/virallens-chat-with-docs",
+    image: `${process.env.PUBLIC_URL}/projects/docchat.webp`,
+    gradient: ["#0891b2", "#6366f1"],
+  },
+  {
+    title: "Anti-Chess",
+    subtitle: "Two-player chess variant",
+    description:
+      "A browser chess game with reversed goals: you win by losing all your pieces. Valid moves are highlighted, captures are mandatory, and turns and game over are handled for two players on one screen.",
+    stack: ["React.js", "Chakra UI", "React Router"],
+    live: "https://chess-app-lyart.vercel.app",
+    code: "https://github.com/vinaykumar7580/Pice-Tech",
+    image: `${process.env.PUBLIC_URL}/projects/anti-chess.webp`,
+    gradient: ["#7c3aed", "#334155"],
+  },
+  {
+    title: "HealthKart Clone",
+    subtitle: "E-commerce · Team project",
+    description:
+      "A learning clone of the HealthKart health-supplement store, built with a team. Covers signup and login, product listing and detail pages, cart, payment and order pages, plus an admin login.",
+    stack: ["React.js", "Redux", "Chakra UI", "Node.js", "Express.js", "MongoDB"],
+    live: "https://healthkart-clone-kappa.vercel.app",
+    code: "https://github.com/vinaykumar7580/Healthkart-Clone",
+    codeBackend: "https://github.com/vinaykumar7580/Healthkart-backend",
+    image: `${process.env.PUBLIC_URL}/projects/healthkart.webp`,
+    gradient: ["#0d9488", "#22d3ee"],
+  },
 ];
 
 export const skillGroups = [
@@ -94,6 +117,13 @@ export const skillGroups = [
     title: "Tools",
     items: ["Git", "GitHub Actions", "Pytest", "Postman", "Docker", "AWS", "Jira", "Firebase", "Zoho Books API", "Vercel", "Render"],
   },
+];
+
+export const softSkills = [
+  { title: "Ownership", text: "Taking modules from database schema to production and looking after them." },
+  { title: "Teamwork", text: "Reviewing teammates' pull requests and delivering features together." },
+  { title: "Problem solving", text: "Tracking down slow APIs and production bugs, then fixing the cause." },
+  { title: "Communication", text: "Explaining technical decisions and progress clearly." },
 ];
 
 export const certifications = [

@@ -42,8 +42,8 @@ export default function Projects() {
 
   return (
     <section id="projects" className="section container">
-      <SectionHeading eyebrow="03 — Projects" title="Things I've built">
-        A full-stack AI platform built end to end — from vision models to the UI.
+      <SectionHeading eyebrow="04 — Projects" title="Things I've built">
+        AI platforms, web apps and a game — every one has a live demo you can open.
       </SectionHeading>
 
       {featured && (
